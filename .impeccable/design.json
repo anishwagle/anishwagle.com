@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T00:00:00Z",
+  "title": "Design System: Wagle D. Anish",
+  "extensions": {
+    "colorMeta": {
+      "flag-blue": {
+        "role": "primary",
+        "displayName": "Flag Blue",
+        "canonical": "#2c4c86",
+        "tonalRamp": [
+          "#0a1c42",
+          "#133377",
+          "#1b4aac",
+          "#2762dd",
+          "#5c88e5",
+          "#91afee",
+          "#bdcff5",
+          "#e9effc"
+        ]
+      },
+      "flag-yellow": {
+        "role": "primary",
+        "displayName": "Flag Yellow",
+        "canonical": "#d6ac42",
+        "tonalRamp": [
+          "#483704",
+          "#826308",
+          "#bb8f0c",
+          "#f0b914",
+          "#f4ca4d",
+          "#f8db87",
+          "#fbeab7",
+          "#fef8e7"
+        ]
+      },
+      "flag-red": {
+        "role": "primary",
+        "displayName": "Flag Red",
+        "canonical": "#a2403a",
+        "tonalRamp": [
+          "#400e0c",
+          "#741916",
+          "#a72520",
+          "#d7332d",
+          "#e16560",
+          "#eb9794",
+          "#f3c1bf",
+          "#fbeaea"
+        ]
+      },
+      "flag-green": {
+        "role": "primary",
+        "displayName": "Flag Green",
+        "canonical": "#2f654a",
+        "tonalRamp": [
+          "#0b4229",
+          "#13774a",
+          "#1cab6b",
+          "#28dc8c",
+          "#5ce5a8",
+          "#91edc4",
+          "#bdf4dc",
+          "#e9fbf3"
+        ]
+      },
+      "flag-white": {
+        "role": "primary",
+        "displayName": "Flag White",
+        "canonical": "#e6e3d9",
+        "tonalRamp": [
+          "#262b22",
+          "#454d3d",
+          "#636f58",
+          "#829173",
+          "#a1ac96",
+          "#bfc7b8",
+          "#d9ddd4",
+          "#f2f4f1"
+        ]
+      },
+      "print-ink": {
+        "role": "neutral",
+        "displayName": "Print Ink",
+        "canonical": "#141414",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#a1a1a1",
+          "#bfbfbf",
+          "#d9d9d9",
+          "#f2f2f2"
+        ]
+      },
+      "sky-ink": {
+        "role": "neutral",
+        "displayName": "Sky Ink",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#a1a1a1",
+          "#bfbfbf",
+          "#d9d9d9",
+          "#f2f2f2"
+        ]
+      },
+      "sky-fallback": {
+        "role": "neutral",
+        "displayName": "Sky Fallback",
+        "canonical": "#17409f",
+        "tonalRamp": [
+          "#0a1b43",
+          "#113078",
+          "#1946ae",
+          "#255ddf",
+          "#5a85e7",
+          "#90acef",
+          "#bccdf5",
+          "#e9eefc"
+        ]
+      },
+      "dusk-night": {
+        "role": "neutral",
+        "displayName": "Dusk Night",
+        "canonical": "#07122e",
+        "tonalRamp": [
+          "#0a1a42",
+          "#122f78",
+          "#1a44ad",
+          "#265ade",
+          "#5b82e6",
+          "#90abee",
+          "#bdccf5",
+          "#e9eefc"
+        ]
+      },
+      "flagcloth-blue": {
+        "role": "secondary",
+        "displayName": "Flag Cloth Blue (WebGL string only)"
+      },
+      "flagcloth-white": {
+        "role": "secondary",
+        "displayName": "Flag Cloth White (WebGL string only)"
+      },
+      "flagcloth-red": {
+        "role": "secondary",
+        "displayName": "Flag Cloth Red (WebGL string only)"
+      },
+      "flagcloth-green": {
+        "role": "secondary",
+        "displayName": "Flag Cloth Green (WebGL string only)"
+      },
+      "flagcloth-yellow": {
+        "role": "secondary",
+        "displayName": "Flag Cloth Yellow (WebGL string only)"
+      },
+      "string-cord": {
+        "role": "secondary",
+        "displayName": "String Cord (WebGL string only)"
+      },
+      "soft-on-dark": {
+        "role": "neutral",
+        "displayName": "Soft On Dark"
+      },
+      "soft-on-light": {
+        "role": "neutral",
+        "displayName": "Soft On Light"
+      },
+      "rule-on-dark": {
+        "role": "neutral",
+        "displayName": "Rule On Dark"
+      },
+      "cord-on-sky": {
+        "role": "neutral",
+        "displayName": "Cord On Sky"
+      },
+      "mask-black": {
+        "role": "neutral",
+        "displayName": "Mask Black (masks only)"
+      },
+      "scrim-sky-foot": {
+        "role": "neutral",
+        "displayName": "Sky Foot Scrim"
+      },
+      "scrim-night-strong": {
+        "role": "neutral",
+        "displayName": "Night Scrim Strong"
+      },
+      "scrim-night-mid": {
+        "role": "neutral",
+        "displayName": "Night Scrim Mid"
+      },
+      "scrim-night-mobile": {
+        "role": "neutral",
+        "displayName": "Night Scrim Mobile"
+      },
+      "halo-night": {
+        "role": "neutral",
+        "displayName": "Night Halo"
+      },
+      "halo-night-strong": {
+        "role": "neutral",
+        "displayName": "Night Halo Strong"
+      },
+      "shade-sky": {
+        "role": "neutral",
+        "displayName": "Sky Shade"
+      },
+      "shade-sky-deep": {
+        "role": "neutral",
+        "displayName": "Sky Shade Deep"
+      },
+      "shade-print-night": {
+        "role": "neutral",
+        "displayName": "Print Shadow Night"
+      },
+      "shade-print-night-deep": {
+        "role": "neutral",
+        "displayName": "Print Shadow Night Deep"
+      },
+      "shade-print-cloth": {
+        "role": "neutral",
+        "displayName": "Print Shadow Cloth"
+      },
+      "shade-print-grass": {
+        "role": "neutral",
+        "displayName": "Print Shadow Grass"
+      },
+      "scrim-night-clear": {
+        "role": "neutral",
+        "displayName": "Night Scrim Clear (gradient end stop)"
+      },
+      "scrim-sky-clear": {
+        "role": "neutral",
+        "displayName": "Sky Foot Scrim Clear (gradient end stop)"
+      }
+    },
+    "typographyMeta": {
+      "display-hero": {
+        "displayName": "Carved Name",
+        "purpose": "The hero name only; the D in flag yellow."
+      },
+      "display-d": {
+        "displayName": "Big D",
+        "purpose": "The D chapter's printed letter."
+      },
+      "display-motto": {
+        "displayName": "Motto",
+        "purpose": "I am the experiment."
+      },
+      "headline-chapter": {
+        "displayName": "Chapter Head",
+        "purpose": "Uppercase chapter heads."
+      },
+      "headline-titles": {
+        "displayName": "Titles Head",
+        "purpose": "The refused-titles line; 46px under 760px."
+      },
+      "spoken-lead": {
+        "displayName": "Spoken Line",
+        "purpose": "Sentence-case League Gothic leads."
+      },
+      "body": {
+        "displayName": "Reading",
+        "purpose": "All paragraphs."
+      },
+      "label-footer": {
+        "displayName": "Footer",
+        "purpose": "Footer line."
+      },
+      "label-credit": {
+        "displayName": "Credit",
+        "purpose": "Defined, currently unattached."
+      }
+    },
+    "shadows": [
+      {
+        "name": "hung-print",
+        "value": "0 24px 40px -12px rgba(8, 20, 50, .5)",
+        "purpose": "Hero portrait."
+      },
+      {
+        "name": "print-on-sky",
+        "value": "0 24px 40px -16px rgba(5, 10, 30, .6)",
+        "purpose": "Framed print in open air."
+      },
+      {
+        "name": "print-on-sky-deep",
+        "value": "0 30px 50px -18px rgba(5, 10, 30, .65)",
+        "purpose": "Larger framed print in open air."
+      },
+      {
+        "name": "print-on-cloth",
+        "value": "0 30px 50px -18px rgba(40, 30, 0, .45)",
+        "purpose": "Prints on white or yellow cloth."
+      },
+      {
+        "name": "pile-print",
+        "value": "0 18px 34px -14px rgba(0, 20, 10, .7)",
+        "purpose": "Prints in the green pile."
+      },
+      {
+        "name": "carved-name",
+        "value": "drop-shadow(0 8px 30px rgba(8, 20, 50, .35))",
+        "purpose": "Filter on the hero name."
+      },
+      {
+        "name": "heading-glow",
+        "value": "0 6px 40px rgba(8, 20, 50, .35)",
+        "purpose": "Text-shadow for heads on the sky."
+      },
+      {
+        "name": "reading-halo",
+        "value": "0 1px 18px rgba(5, 12, 30, .7)",
+        "purpose": "Text-shadow for reading text on the sky (16px / .6 on the hero line)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-long",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Link-row nudges, .5s."
+      },
+      {
+        "name": "reveal",
+        "value": "expo.out, 1.1-1.2s, stagger .12-.14s, rise 28-40px",
+        "purpose": "GSAP reveals of lines and rows."
+      },
+      {
+        "name": "dusk",
+        "value": "--dusk 0 -> .58 (D chapter) -> .78 (to end), scrubbed",
+        "purpose": "Night deepening over the sky."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "small",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Cloth Chapter (yellow)",
+      "kind": "card",
+      "refersTo": "cloth-yellow",
+      "description": "A woven cotton chapter with a frayed top hem; one flag colour per chapter.",
+      "html": "<section class=\"ds-cloth\"><h2 class=\"ds-head\">Where I stand</h2><p class=\"ds-lead\">I question everything.</p></section>",
+      "css": ".ds-cloth { background-color: #d6ac42; background-image: var(--weave, none); background-size: 240px; color: #141414; padding: 48px 32px; -webkit-mask: linear-gradient(#000,#000); } .ds-head { font: 400 64px/.9 'League Gothic','Arial Narrow',sans-serif; text-transform: uppercase; margin: 0 0 16px; } .ds-lead { font: 400 32px/1.2 'League Gothic','Arial Narrow',sans-serif; margin: 0; }"
+    },
+    {
+      "name": "Cloth Chapter (red)",
+      "kind": "card",
+      "refersTo": "cloth-red",
+      "description": "Red cloth with white type.",
+      "html": "<section class=\"ds-cloth-red\"><h2>Where I stand</h2><p>And when something wrong happens in front of me, I won't stay quiet.</p></section>",
+      "css": ".ds-cloth-red { background: #a2403a; color: #fff; padding: 48px 32px; } .ds-cloth-red h2 { font: 400 64px/.9 'League Gothic','Arial Narrow',sans-serif; text-transform: uppercase; margin: 0 0 16px; } .ds-cloth-red p { font: 400 18px/1.55 'Public Sans',system-ui,sans-serif; margin: 0; }"
+    },
+    {
+      "name": "Matted Print",
+      "kind": "custom",
+      "refersTo": "print-mat",
+      "description": "A photograph as a physical print: white mat, slight tilt, tinted shadow.",
+      "html": "<figure class=\"ds-print\"><div class=\"ds-photo\"></div></figure>",
+      "css": ".ds-print { margin: 24px; width: 160px; rotate: 2deg; } .ds-photo { aspect-ratio: 3/4; background: linear-gradient(#3a6fd0,#14284a); border: 7px solid #e6e3d9; box-shadow: 0 24px 40px -16px rgba(5, 10, 30, .6); }"
+    },
+    {
+      "name": "Link Row",
+      "kind": "nav",
+      "refersTo": "port-row",
+      "description": "A carved link name between hairlines, URL and arrow on the right.",
+      "html": "<a class=\"ds-port\" href=\"#\"><span class=\"ds-pname\">Prayogsala</span><span class=\"ds-pwhat\">The public record of every experiment</span><span class=\"ds-purl\">prayogsala.com &rarr;</span></a>",
+      "css": ".ds-port { display: grid; grid-template-columns: 1fr auto; gap: 6px 32px; padding: 28px 16px; background: #2c4c86; color: #fff; text-decoration: none; border-top: 1.5px solid rgba(255, 255, 255, .75); border-bottom: 1.5px solid rgba(255, 255, 255, .75); } .ds-pname { font: 400 56px/.9 'League Gothic','Arial Narrow',sans-serif; text-transform: uppercase; transition: transform .5s cubic-bezier(.16, 1, .3, 1); } .ds-pwhat { color: rgba(255, 255, 255, .82); font: 400 17px/1.55 'Public Sans',system-ui,sans-serif; } .ds-purl { grid-column: 2; grid-row: 1 / span 2; align-self: center; font: 600 17px 'Public Sans',system-ui,sans-serif; } .ds-port:hover .ds-pname, .ds-port:focus-visible .ds-pname { transform: translateX(.12em); } .ds-port:focus-visible { outline: 3px solid #d6ac42; outline-offset: 4px; }"
+    },
+    {
+      "name": "Skip Link",
+      "kind": "button",
+      "refersTo": "skip-link",
+      "description": "Flag-white block revealed on focus.",
+      "html": "<a class=\"ds-skip\" href=\"#\">Skip to the story</a>",
+      "css": ".ds-skip { display: inline-block; padding: 10px 16px; background: #e6e3d9; color: #141414; font: 600 17px 'Public Sans',system-ui,sans-serif; text-decoration: none; } .ds-skip:focus-visible { outline: 3px solid #d6ac42; outline-offset: 4px; }"
+    },
+    {
+      "name": "Sky Heading",
+      "kind": "custom",
+      "refersTo": "headline-chapter",
+      "description": "Carved head on the night sky behind a scrim, with a soft glow.",
+      "html": "<div class=\"ds-sky\"><h2>Engineer. Entrepreneur.</h2><p>A title should be earned, not claimed.</p></div>",
+      "css": ".ds-sky { padding: 48px 32px; color: #fff; background: linear-gradient(0deg, rgba(5, 12, 30, .8) 0%, rgba(5, 12, 30, .45) 30%, rgba(5, 12, 30, 0) 55%), linear-gradient(#17409f, #07122e); } .ds-sky h2 { font: 400 64px/.9 'League Gothic','Arial Narrow',sans-serif; text-transform: uppercase; text-shadow: 0 6px 40px rgba(8, 20, 50, .35); margin: 0 0 16px; text-align: right; } .ds-sky p { color: rgba(255, 255, 255, .82); font: 400 18px/1.55 'Public Sans',system-ui,sans-serif; text-shadow: 0 1px 18px rgba(5, 12, 30, .7); margin: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The String on the Pass",
+    "overview": "This is one long page told under the real Mardi Himal sky. A fixed photograph of the pass sits behind everything. A transparent WebGL string of five-colour cotton prayer flags crosses it and runs past both screen edges, and a navy night settles over the photo as the reader scrolls. The story alternates between two kinds of chapter. In open-air chapters the words stand directly on the sky, behind a night scrim. Cloth chapters are full-width panels of woven cotton, one flag colour each, hung with a frayed top hem.\n\nThe type is carved and spoken. League Gothic does the carving (uppercase heads, the name, the motto) and also speaks the long sentence-case lines. Public Sans carries the reading text. Photographs are treated as physical prints: matted in white, slightly tilted and casting soft shadows, either hung on a cord or dropped in a loose pile. Nothing is rounded, glassy or floating in a card.",
+    "keyCharacteristics": [
+      "A real photo sky (the pass, the clouds) is the open-air ground. A navy night overlay deepens with scroll (dusk goes 0 to .58 to .78).",
+      "The five flag colours fill whole chapter grounds. They are never scattered as small accents over one surface.",
+      "Every cloth chapter has a woven cotton texture (two feTurbulence thread layers) and a frayed hem.",
+      "League Gothic is used at 400 only; Public Sans at 400, 500 and 600 only.",
+      "Prints have white mats and a tilt of about 2deg. Depth comes from soft, low, tinted shadows."
+    ],
+    "rules": [
+      {
+        "name": "The One Flag Per Chapter Rule",
+        "body": "A cloth chapter is a single flag colour, edge to edge. Flag colours never mix inside one chapter. The only exceptions are the red D on yellow and the yellow line on green.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinted Shadow Rule",
+        "body": "Shadows are never neutral grey. They are navy on the sky, olive-brown on light cloth and deep green in the green pile.",
+        "section": "colors"
+      },
+      {
+        "name": "The Carved And Spoken Rule",
+        "body": "League Gothic is uppercase when it names something and sentence case when it says something. Public Sans is never set in uppercase.",
+        "section": "typography"
+      },
+      {
+        "name": "The Prints Only Rule",
+        "body": "Only photographs cast box-shadows. Text gets a soft halo on the sky and none on cloth.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do give each new chapter one flag colour as its whole ground, with the weave and the frayed hem.",
+      "Do put words that stand on the photo behind the night scrim, with a night halo.",
+      "Do mat every photograph in white and tilt it slightly, and tint its shadow to the ground it sits on.",
+      "Do keep reduced-motion parity. Without motion, the string stays on the pass and the sky is dimmed from the start."
+    ],
+    "donts": [
+      "Don't use rounded corners, cards or glass panels. The only radius is the 2px peg.",
+      "Don't introduce a sixth hue or grey shadows.",
+      "Don't set Public Sans in uppercase or use League Gothic at any weight but 400."
+    ]
+  }
+}
