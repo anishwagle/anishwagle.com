@@ -273,8 +273,9 @@ Everything is square. Prints have square white mats (7px; 5px in the pile; 3px i
 ### Print pile
 - 36 white-matted prints in a dense grid. Each print has its own span, rotation, offset, z-index and scroll speed (data-speed parallax). A hovered print rises to z 9.
 
-### Link rows (ports)
-- Full-width rows between hairlines. Each row holds a carved name, a soft-on-dark description and a 600-weight URL with an SVG-mask arrow. On hover or focus, the name moves .12em right and the arrow 3px up and right, over .5s on `cubic-bezier(.16, 1, .3, 1)`.
+### Introduction and company tree (ports)
+- The last section opens with a full introduction: two tilted white-bordered prints (founder, maker) beside a carved greeting, title chips (the Founder and CEO chip filled flag-white with blue text, the rest outlined) and a short soft-on-dark paragraph. Below it, Wagle Universal Solutions is the parent row; client work, Prayogsala, AstroEngine and Seal Social hang off one vertical hairline in a two-column grid (one column on phones).
+- Link rows sit between hairlines. Each row holds a carved name, a soft-on-dark description and a 600-weight URL with an SVG-mask arrow. On hover or focus, the name moves .12em right and the arrow 3px up and right, over .5s on `cubic-bezier(.16, 1, .3, 1)`.
 
 ### Focus and skip
 - Focus ring: a 3px flag-yellow outline with a 4px offset, everywhere. Skip link: a flag-white block with print-ink 600 text, hidden above the viewport until focused.

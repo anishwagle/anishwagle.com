@@ -130,17 +130,37 @@ main > .cloth { margin-top: -14px; padding-top: calc(clamp(96px, 15vh, 170px) + 
 .m2 { margin-top: .15em; font-size: clamp(64px, 10vw, 168px); text-transform: uppercase; line-height: .84; max-width: 6.2em; }
 
 /* ports */
-.ports ul { list-style: none; margin-top: 2.8rem; border-top: 1.5px solid rgba(255, 255, 255, .75); }
-.ports li { border-bottom: 1.5px solid rgba(255, 255, 255, .75); }
-.ports a { display: grid; grid-template-columns: 1fr auto; gap: .35rem 2rem; padding: 4.5vh 0; text-decoration: none; }
+.intro { display: grid; grid-template-columns: 6fr 6fr; gap: clamp(32px, 6vw, 110px); align-items: center; margin-top: 3rem; }
+.intro-photos { display: grid; grid-template-columns: 1fr 1fr; }
+.intro-photos img { width: 100%; border: 7px solid var(--white); box-shadow: 0 24px 40px -16px rgba(5, 10, 30, .6); rotate: -3deg; }
+.intro-photos img + img { rotate: 3deg; margin: 22% 0 0 -14%; }
+.intro-text { display: grid; gap: 1.2rem; }
+.hi { font: 400 clamp(34px, 3.6vw, 60px)/1.05 var(--carve); }
+.roles { display: flex; flex-wrap: wrap; gap: .5rem; }
+.roles span { border: 1.5px solid rgba(255, 255, 255, .75); padding: .35em .85em; font-size: 15px; font-weight: 600; }
+.roles span:first-child { background: var(--white); border-color: var(--white); color: var(--blue); }
+.intro-text p:last-child { color: var(--soft-on-dark); max-width: 52ch; }
+/* the company first, then everything it holds, each marked by a flag colour */
+.house { margin-top: 12vh; }
+.house a { display: grid; grid-template-columns: 1fr auto; gap: .35rem 2rem; padding: 4vh 0; text-decoration: none; }
+.house .parent { border-top: 1.5px solid rgba(255, 255, 255, .75); border-bottom: 1.5px solid rgba(255, 255, 255, .75); }
+.house ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1vh clamp(32px, 6vw, 110px); margin-top: 2vh; }
+.house li a::before { content: ""; width: 3rem; height: 6px; margin-bottom: .8rem; background: var(--flag); }
+.house li:nth-child(1) { --flag: var(--white); }
+.house li:nth-child(2) { --flag: var(--red); }
+.house li:nth-child(3) { --flag: var(--yellow); }
+.house li:nth-child(4) { --flag: var(--green); }
 .pname { font: 400 clamp(40px, 6vw, 100px)/.9 var(--carve); text-transform: uppercase; transition: transform .5s var(--ease); }
-.pwhat { color: var(--soft-on-dark); max-width: 62ch; }
+.house li .pname { font-size: clamp(32px, 3.4vw, 56px); }
+.house li .purl { grid-column: 1; grid-row: auto; margin-top: .4rem; }
+.house li a { grid-template-columns: 1fr; }
+.pwhat { grid-column: 1; color: var(--soft-on-dark); max-width: 62ch; }
 .purl { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-weight: 600; display: inline-flex; gap: .4em; align-items: center; }
 .purl::after { content: ""; width: .8em; height: .8em; background: currentColor; transition: transform .5s var(--ease);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12 12 4M5.5 4H12v6.5' fill='none' stroke='black' stroke-width='1.8'/%3E%3C/svg%3E") center / contain no-repeat;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12 12 4M5.5 4H12v6.5' fill='none' stroke='black' stroke-width='1.8'/%3E%3C/svg%3E") center / contain no-repeat; }
-.ports a:hover .pname, .ports a:focus-visible .pname { transform: translateX(.12em); }
-.ports a:hover .purl::after, .ports a:focus-visible .purl::after { transform: translate(3px, -3px); }
+.house a:hover .pname, .house a:focus-visible .pname { transform: translateX(.12em); }
+.house a:hover .purl::after, .house a:focus-visible .purl::after { transform: translate(3px, -3px); }
 footer { margin-top: 8vh; display: grid; gap: .4rem; color: var(--soft-on-dark); font-size: 15px; }
 .ports footer a { display: inline; padding: 0; text-decoration: underline; text-underline-offset: .2em; }
 
@@ -160,8 +180,10 @@ footer { margin-top: 8vh; display: grid; gap: .4rem; color: var(--soft-on-dark);
   .release .backdrop { object-position: 50% 100%; }
   .release::before { background: rgba(5, 12, 30, .5); }
   .quit-photo { width: 72%; position: static; order: -1; margin: 0 0 2rem; }
-  .ports a { grid-template-columns: 1fr; }
+  .house a { grid-template-columns: 1fr; }
   .purl { grid-column: 1; grid-row: auto; }
+  .intro, .house ul { grid-template-columns: 1fr; }
+  .intro-photos { width: 86%; }
 }
 
 

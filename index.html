@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wagle D. Anish (Anish Wagle) | I am the experiment</title>
-<meta name="description" content="Anish Wagle (Wagle D. Anish) quit software engineering at 28 to live on his own terms. He runs Wagle Universal Solutions and films experiments at Prayogsala.">
+<meta name="description" content="Anish Wagle (Wagle D. Anish) founded Wagle Universal Solutions, home of Prayogsala, AstroEngine and Seal Social. He quit engineering at 28 to live freely.">
 <link rel="canonical" href="https://anishwagle.com/">
 <meta name="author" content="Anish Wagle">
 <meta name="theme-color" content="#2c4c86">
@@ -33,23 +33,79 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": "https://anishwagle.com/",
-  "name": "Anish Wagle",
-  "mainEntity": {
-    "@type": "Person",
-    "@id": "https://anishwagle.com/#person",
-    "name": "Anish Wagle",
-    "alternateName": "Wagle D. Anish",
-    "url": "https://anishwagle.com/",
-    "image": "https://anishwagle.com/images/hello.webp",
-    "description": "Software engineer from Nepal who quit his job at 28 to live on his own terms. He runs Wagle Universal Solutions, builds AstroEngine and films public experiments at Prayogsala. His motto: I am not an Expert, I am the experiment.",
-    "jobTitle": "Software engineer",
-    "homeLocation": {"@type": "Country", "name": "Nepal"},
-    "knowsAbout": ["Software engineering", "Web applications"],
-    "worksFor": {"@type": "Organization", "name": "Wagle Universal Solutions", "url": "https://wagleus.com/"},
-    "sameAs": ["https://wagleus.com/", "https://prayogsala.com/"]
-  }
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://anishwagle.com/#page",
+      "url": "https://anishwagle.com/",
+      "name": "Wagle D. Anish (Anish Wagle)",
+      "mainEntity": {
+        "@id": "https://anishwagle.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anishwagle.com/#person",
+      "name": "Anish Wagle",
+      "alternateName": "Wagle D. Anish",
+      "url": "https://anishwagle.com/",
+      "image": "https://anishwagle.com/images/hello.webp",
+      "description": "Founder and CEO of Wagle Universal Solutions, a software company in Nepal whose R&D wing is Prayogsala and whose in-house projects include AstroEngine and Seal Social. He quit software engineering at 28 to live on his own terms. His motto: I am not an Expert, I am the experiment.",
+      "jobTitle": "Founder and CEO",
+      "worksFor": {
+        "@id": "https://wagleus.com/#organization"
+      },
+      "homeLocation": {
+        "@type": "Country",
+        "name": "Nepal"
+      },
+      "knowsAbout": [
+        "Software engineering",
+        "Web applications",
+        "Vedic astrology software"
+      ],
+      "sameAs": [
+        "https://github.com/anishwagle"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://wagleus.com/#organization",
+      "name": "Wagle Universal Solutions",
+      "url": "https://wagleus.com/",
+      "founder": {
+        "@id": "https://anishwagle.com/#person"
+      },
+      "subOrganization": [
+        {
+          "@type": "Organization",
+          "@id": "https://prayogsala.com/#organization",
+          "name": "Prayogsala",
+          "url": "https://prayogsala.com/",
+          "description": "The R&D wing of Wagle Universal Solutions.",
+          "sameAs": [
+            "https://www.youtube.com/@PrayogsalaLabs"
+          ]
+        }
+      ],
+      "owns": [
+        {
+          "@type": "WebApplication",
+          "name": "AstroEngine",
+          "url": "https://astroengine.ai/",
+          "applicationCategory": "LifestyleApplication",
+          "operatingSystem": "Web"
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Seal Social",
+          "url": "https://seal.social/",
+          "applicationCategory": "SocialNetworkingApplication",
+          "operatingSystem": "Web"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <script>
@@ -111,7 +167,6 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <p>Around then I read The Alchemist. Santiago sells every sheep he owns, sure that selling them is the hard part, and then has to spend a year cleaning glass in a crystal shop before he can go any further. I've sold my sheep. I'm in the crystal shop now.</p>
       <p>I read Siddhartha that year too, and argued with it the whole way. He walks away from every person who loved him and calls it a journey. I went the other way, back home.</p>
       <p>I keep the record in public because a number I have to publish is much harder to lie to myself about. I film it because I'd like to make a living this way one day.</p>
-      <p class="aside">It isn't advice. My parents had already built the house, living there is cheap, I had savings, and I can go back to engineering if this goes nowhere. That's why I could take the risk. Your situation isn't mine, and I'm not telling anyone to quit their job.</p>
     </div>
     <figure class="quit-photo"><img src="images/question.webp" alt="Black and white portrait of Anish, looking straight at the camera" width="900" height="1200" loading="lazy"></figure>
   </section>
@@ -121,7 +176,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <h2 id="tried-h">How I mean to spend it</h2>
       <ol class="open">
         <li><strong>Backing people</strong><span>helping and supporting whoever I can, wherever I can.</span></li>
-        <li><strong>Building</strong><span>making all kinds of things: Wagle Universal Solutions, the software company I run from Lalitpur; AstroEngine, our in-house project; Seal Social, a social network for verified people that we're still building; Prayogsala; and whatever comes next.</span></li>
+        <li><strong>Building</strong><span>making all kinds of things, all of them under Wagle Universal Solutions, the company I founded: our client work, Prayogsala, AstroEngine, Seal Social, and whatever comes next.</span></li>
         <li><strong>Reading</strong><span>more every year, to get a little wiser than I was, and writing down what I actually took from each book.</span></li>
         <li><strong>Seeing the world</strong><span>all 77 districts of Nepal first, not just the ten everybody films, because the quiet ones are where most people actually live. Then further out. So far that has meant Janakpur on a Sunday morning, Bhedetar at sunrise, the tea gardens of Kanyam, Sikkim, Darjeeling and the Taj Mahal at sunset.</span></li>
       </ol>
@@ -187,7 +242,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <p class="lead">I question everything, including what I was taught and what I believe today.</p>
     <p class="lead">And when something wrong happens in front of me, I won't stay quiet. I'll do my part.</p>
     <p>It's why I built AstroEngine. In a lot of Nepali and Indian families, someone takes a birth chart to an astrologer, hears that something bad is coming, and is then sold the cure by the same person: a gemstone, a puja, a yantra. My own family believes in astrology, and I respect that. What I won't accept is a shop attached to people's fear. So I spent three months turning the source text into rules a computer can check, with nobody reading your face and no remedy for sale.</p>
-    <p>That goes for work too. My company has a written constitution, and some things are off the table whoever is paying: gambling platforms, loans built to trap people in debt, and anything whose business depends on addiction or deception.</p>
+    <p>That goes for my company too. Some work is off the table whoever is paying: gambling platforms, loans built to trap people in debt, and anything whose business depends on addiction or deception.</p>
   </section>
 
   <section class="release place bleed" aria-labelledby="release-h">
@@ -199,12 +254,28 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
   <section class="ports place cloth blue" aria-labelledby="ports-h">
     <h2 id="ports-h">Where the experiments land</h2>
-    <ul>
-      <li><a href="https://prayogsala.com/"><span class="pname">Prayogsala</span><span class="pwhat">The public record of every experiment: the films, the write-ups, a map of every district I've reached, and photographs anyone can reuse.</span><span class="purl">prayogsala.com</span></a></li>
-      <li><a href="https://wagleus.com/"><span class="pname">Wagle Universal Solutions</span><span class="pwhat">My software company, in Lalitpur since 2024. We build for clients in the UK, Australia and Nepal, and keep what we build running after launch.</span><span class="purl">wagleus.com</span></a></li>
-      <li><a href="https://astroengine.ai/"><span class="pname">AstroEngine</span><span class="pwhat">Our in-house project: Vedic astrology readings that cite their sources. We turned all 4,197 verses of the Brihat Parashara Hora Shastra into rules a computer can check, so every line of a reading points back to its verse.</span><span class="purl">astroengine.ai</span></a></li>
-    </ul>
-    <footer><p>Wagle D. Anish. Still smiling, still testing.</p><p>&copy; 2026 <a href="https://www.wagleus.com/" target="_blank" rel="noopener">Wagle Universal Solutions</a></p></footer>
+    <div class="intro">
+      <div class="intro-photos">
+        <img src="images/founder.webp" alt="Anish in a maroon coat and daura suruwal, leaning on a white car under trees" width="900" height="1200" loading="lazy">
+        <img src="images/maker.webp" alt="Anish holding a camera in front of a waterfall in Sikkim" width="900" height="1200" loading="lazy">
+      </div>
+      <div class="intro-text">
+        <p class="hi">I'm Anish Wagle. Wagle D. Anish, if you've read this far.</p>
+        <p class="roles"><span>Founder and CEO, Wagle Universal Solutions</span> <span>Engineer</span> <span>Entrepreneur</span> <span>Creator</span> <span>Philosopher</span></p>
+        <p>I studied computer engineering, wrote software for almost six years, and started my own company in 2024. Everything I build now happens inside it.</p>
+      </div>
+    </div>
+    <div class="house">
+      <a class="parent" href="https://wagleus.com/"><span class="pname">Wagle Universal Solutions</span><span class="pwhat">The company I founded and run. Everything below is part of it.</span><span class="purl">wagleus.com</span></a>
+      <ul>
+        <li><a href="https://wagleus.com/#work"><span class="pname">Client work</span><span class="pwhat">Software for clients in the UK, Australia and Nepal, kept running after launch. The portfolio is on our site.</span><span class="purl">wagleus.com/#work</span></a></li>
+        <li><a href="https://prayogsala.com/"><span class="pname">Prayogsala</span><span class="pwhat">Our R&amp;D wing and the public record of every experiment: the films, the write-ups, a map of every district I've reached, and photographs anyone can reuse.</span><span class="purl">prayogsala.com</span></a></li>
+        <li><a href="https://astroengine.ai/"><span class="pname">AstroEngine</span><span class="pwhat">In-house: Vedic astrology readings that cite their sources. All 4,197 verses of the Brihat Parashara Hora Shastra turned into rules a computer can check, so every line of a reading points back to its verse.</span><span class="purl">astroengine.ai</span></a></li>
+        <li><a href="https://seal.social/"><span class="pname">Seal Social</span><span class="pwhat">In-house: a social network for verified people, still being built.</span><span class="purl">seal.social</span></a></li>
+      </ul>
+    </div>
+    <footer><p>Wagle D. Anish. Still smiling, still testing.</p><p>&copy; <span id="yr">2026</span> <a href="https://www.wagleus.com/" target="_blank" rel="noopener">Wagle Universal Solutions</a></p></footer>
+    <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
   </section>
 </main>
 
