@@ -172,6 +172,7 @@ footer { margin-top: 8vh; display: grid; gap: .4rem; color: var(--soft-on-dark);
   .sky { background-position: 0 0, 26% 50%, 0 0; }
   .free { left: var(--pad); right: var(--pad); bottom: 5vh; text-align: left; }
   .tried-head { grid-template-columns: 1fr; }
+  .tried-head h2 { position: static; }
   .life { grid-template-columns: repeat(6, 1fr); grid-auto-rows: 15vw; gap: 5px; }
   .life figure { grid-column: span min(var(--c), 3); grid-row: span min(var(--r), 2); }
   .life img { border-width: 3px; }
