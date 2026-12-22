@@ -193,7 +193,7 @@ async function build() {
 /* ------------------------------------------------------------ scroll choreography */
 function choreograph(frame, onTitles) {
   gsap.registerPlugin(ScrollTrigger);
-  const lenis = new Lenis({ lerp: .1 });
+  const lenis = window.lenis = new Lenis({ lerp: .1 });
   lenis.on('scroll', ScrollTrigger.update);
   gsap.ticker.add(t => { lenis.raf(t * 1000); frame(lenis.velocity); });
   gsap.ticker.lagSmoothing(0);
@@ -232,4 +232,45 @@ function choreograph(frame, onTitles) {
 
   gsap.from('.ports li', { y: 40, opacity: 0, duration: 1.1, stagger: .12, ease: 'expo.out', scrollTrigger: { trigger: '.ports ul', start: 'top 80%' } });
   document.fonts.ready.then(() => ScrollTrigger.refresh());
+}
+
+
+/* ------------------------------------------------------------ photo viewer */
+// Native <dialog>: Esc, focus trap and the backdrop come free; arrows and swipes step through.
+{
+  const figs = [...document.querySelectorAll('.life figure')];
+  const dlg = document.createElement('dialog');
+  dlg.className = 'viewer';
+  dlg.setAttribute('aria-label', 'Photo');
+  dlg.innerHTML = `<figure><img alt=""><figcaption></figcaption></figure>
+    <button class="v-close" type="button" aria-label="Close">×</button>
+    <button class="v-prev" type="button" aria-label="Previous photo">‹</button>
+    <button class="v-next" type="button" aria-label="Next photo">›</button>`;
+  document.body.append(dlg);
+  const img = dlg.querySelector('img'), cap = dlg.querySelector('figcaption');
+  let at = 0;
+  const show = i => {
+    at = (i + figs.length) % figs.length;
+    const src = figs[at].querySelector('img');
+    img.src = src.dataset.full || src.currentSrc || src.src;
+    img.alt = cap.textContent = src.alt;
+    cap.dataset.n = `${at + 1} / ${figs.length}`;
+  };
+  const open = i => { show(i); dlg.showModal(); window.lenis?.stop(); };
+  dlg.addEventListener('close', () => { window.lenis?.start(); figs[at].focus(); });
+  figs.forEach((f, i) => {
+    f.tabIndex = 0;
+    f.setAttribute('role', 'button');
+    f.setAttribute('aria-label', 'View photo: ' + f.querySelector('img').alt);
+    f.addEventListener('click', () => open(i));
+    f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
+  });
+  dlg.querySelector('.v-close').onclick = () => dlg.close();
+  dlg.querySelector('.v-prev').onclick = () => show(at - 1);
+  dlg.querySelector('.v-next').onclick = () => show(at + 1);
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); });
+  let x0 = null;
+  dlg.addEventListener('pointerdown', e => { x0 = e.clientX; });
+  dlg.addEventListener('pointerup', e => { if (x0 !== null && Math.abs(e.clientX - x0) > 50) show(at + (e.clientX < x0 ? 1 : -1)); x0 = null; });
 }
