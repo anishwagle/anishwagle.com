@@ -253,7 +253,7 @@ function choreograph(frame, onTitles) {
     at = (i + figs.length) % figs.length;
     const src = figs[at].querySelector('img');
     img.src = src.dataset.full || src.currentSrc || src.src;
-    img.alt = cap.textContent = src.alt;
+    img.alt = src.alt;
     cap.dataset.n = `${at + 1} / ${figs.length}`;
   };
   const open = i => { show(i); dlg.showModal(); window.lenis?.stop(); };
