@@ -249,10 +249,12 @@ function choreograph(frame, onTitles) {
   document.body.append(dlg);
   const img = dlg.querySelector('img'), cap = dlg.querySelector('figcaption');
   let at = 0;
+  const full = i => figs[i].querySelector('img').getAttribute('src').replace('images/life/', 'images/life/full/');
   const show = i => {
     at = (i + figs.length) % figs.length;
     const src = figs[at].querySelector('img');
-    img.src = src.dataset.full || src.currentSrc || src.src;
+    img.src = full(at);
+    new Image().src = full((at + 1) % figs.length); // warm the next photo so stepping is instant
     img.alt = src.alt;
     cap.dataset.n = `${at + 1} / ${figs.length}`;
   };
