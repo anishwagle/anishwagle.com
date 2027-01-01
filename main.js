@@ -239,6 +239,9 @@ function choreograph(frame, onTitles) {
 // Native <dialog>: Esc, focus trap and the backdrop come free; arrows and swipes step through.
 {
   const figs = [...document.querySelectorAll('.life figure')];
+  // A quick phone scroll outruns lazy loading and shows blank frames, so fetch the whole wall once the page is up.
+  const fetchWall = () => figs.forEach(f => { f.querySelector('img').loading = 'eager'; });
+  if (document.readyState === 'complete') fetchWall(); else addEventListener('load', fetchWall, { once: true });
   const dlg = document.createElement('dialog');
   dlg.className = 'viewer';
   dlg.setAttribute('aria-label', 'Photo');
